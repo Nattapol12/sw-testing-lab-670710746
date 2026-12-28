@@ -1,21 +1,4 @@
-<<<<<<< HEAD
-TC - weight_kg - distance_km - member - expected_baht - technique
-TC01 - 0.5 - 30 - none - 50 - EP
-TC02 - 3 - 120 - VIP - 127.5 - EP
-TC03 - 0.05 - 30 - none - ไม่รับจัดส่ง - EP
-TC04 - 15 - 100 - normal - 380 - EP
-TC05 - 5.5 - 250 - VIP - 255 - EP
-TC06 - 21 - 30 - none - ไม่รับจัดส่ง - EP
-TC07 - 0.1 - 30 - none - 50 - BVA
-TC08 - 1.0 - 30 - none - 50 - BVA
-TC09 - 1.1 - 30 - none - 100 - BVA
-TC10 - 5.0 - 30 - none - 100 - BVA
-TC11 - 5.1 - 30 - none - 200 - BVA
-TC12 - 10.0 - 30 - none - 200 - BVA
-TC13 - 10.1 - 30 - none - 350 - BVA
-TC14 - 20.0 - 30 - none - 350 - BVA
-TC15 - 3 - 501 - VIP - 297.5 - BVA
-=======
+
 TC ,weight_kg ,distance_km ,member ,expected_baht ,technique
 TC01 ,0.5,30,none ,50,EP
 TC02 ,3,120,VIP ,127.5,EP
@@ -27,7 +10,4 @@ TC07 ,0.1,30,none ,50,BVA
 TC08,1,30,none ,50,BVA
 TC09,1.1,30,none ,100,BVA
 TC10,5,30,none ,100,BVA
-,,,,,
-,,,,,
-,,,,,
->>>>>>> 8956a92 (Workshop Black Box)
+
